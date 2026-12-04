@@ -1,2 +1,5 @@
 src/jecs/src/Shared/Jecs.luau
 src/iris/src/Shared
+src/luau-polyfill/src/Shared/*/
+src/react/src/Shared/*/
+src/roact/src/Shared/*/

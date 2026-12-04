@@ -1,0 +1,43 @@
+{
+  "name": "@quenty/react",
+  "version": "1.0.0",
+  "description": "React 17 for Roblox (React and ReactRoblox), forked from jsdotlua's react-lua",
+  "keywords": [
+    "Roblox",
+    "Nevermore",
+    "Lua",
+    "react",
+    "react-lua",
+    "ui"
+  ],
+  "bugs": {
+    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "directory": "src/react/"
+  },
+  "funding": {
+    "type": "patreon",
+    "url": "https://www.patreon.com/quenty"
+  },
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm"
+  },
+  "contributors": [
+    "Quenty",
+    "Roblox",
+    "jsdotlua"
+  ],
+  "dependencies": {
+    "@quenty/loader": "workspace:*",
+    "@quenty/luau-polyfill": "workspace:*",
+    "@quenty/nevermore-test-runner": "workspace:*",
+    "@quentystudios/jest-lua": "3.10.0-quenty.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
