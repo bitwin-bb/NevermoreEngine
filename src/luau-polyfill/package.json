@@ -1,0 +1,43 @@
+{
+  "name": "@quenty/luau-polyfill",
+  "version": "1.0.0",
+  "description": "JavaScript standard library for Luau (Array, Object, Map, Set, Promise, Symbol, timers and more), forked from jsdotlua's luau-polyfill",
+  "keywords": [
+    "Roblox",
+    "Nevermore",
+    "Lua",
+    "luau-polyfill",
+    "polyfill",
+    "javascript"
+  ],
+  "bugs": {
+    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "directory": "src/luau-polyfill/"
+  },
+  "funding": {
+    "type": "patreon",
+    "url": "https://www.patreon.com/quenty"
+  },
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm"
+  },
+  "contributors": [
+    "Quenty",
+    "Roblox",
+    "jsdotlua",
+    "evaera"
+  ],
+  "dependencies": {
+    "@quenty/loader": "workspace:*",
+    "@quenty/nevermore-test-runner": "workspace:*",
+    "@quentystudios/jest-lua": "3.10.0-quenty.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

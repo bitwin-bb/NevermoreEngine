@@ -1,6 +1,7 @@
 # This file specifies selene linting rules
 std = "roblox+testez"
-exclude = ["**/node_modules/**", "**/Vendor/png.lua"]
+# Forks kept as upstream wrote them: src/luau-polyfill, src/react and src/roact
+exclude = ["**/node_modules/**", "**/Vendor/png.lua", "src/Shared/LuauPolyfill/**", "src/Shared/Js*/**", "src/Shared/React/**", "src/Shared/ReactRoblox/**", "src/Shared/ReactReconciler/**", "src/Shared/ReactScheduler/**", "src/Shared/ReactShared/**", "src/Shared/Roact/**"]
 
 [rules]
 if_same_then_else = "allow" # This actually makes code less clear sometimes
