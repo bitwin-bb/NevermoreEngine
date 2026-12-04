@@ -19,7 +19,7 @@ Scala 3 concepts for Roblox: Option, Either, Try, immutable collections, pattern
 ## Installation
 
 ```
-npm install @quenty/scala --save
+npm install @bitwin-bb/scala --save
 ```
 
 ## Usage

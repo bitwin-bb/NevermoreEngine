@@ -19,10 +19,10 @@ React 17 for Roblox (React and ReactRoblox), forked from jsdotlua's react-lua
 ## Installation
 
 ```
-npm install @quenty/react --save
+npm install @bitwin-bb/react --save
 ```
 
-Forked from [react-lua](https://github.com/jsdotlua/react-lua) 17.2.1, Roblox's translation of React 17. Its code is unchanged except for comments (a docs header, and upstream doc comments made plain so they stay off the Nevermore docs site) and how the modules find each other: they load through the Nevermore loader, and their JavaScript standard library comes from `@quenty/luau-polyfill`.
+Forked from [react-lua](https://github.com/jsdotlua/react-lua) 17.2.1, Roblox's translation of React 17. Its code is unchanged except for comments (a docs header, and upstream doc comments made plain so they stay off the Nevermore docs site) and how the modules find each other: they load through the Nevermore loader, and their JavaScript standard library comes from `@bitwin-bb/luau-polyfill`.
 
 | Module | Upstream package |
 | --- | --- |

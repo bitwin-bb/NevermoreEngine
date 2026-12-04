@@ -4674,12 +4674,12 @@ importers:
 
   src/react:
     dependencies:
+      '@bitwin-bb/luau-polyfill':
+        specifier: workspace:*
+        version: link:../luau-polyfill
       '@quenty/loader':
         specifier: workspace:*
         version: link:../loader
-      '@quenty/luau-polyfill':
-        specifier: workspace:*
-        version: link:../luau-polyfill
       '@quenty/nevermore-test-runner':
         specifier: workspace:*
         version: link:../nevermore-test-runner
@@ -5162,6 +5162,9 @@ importers:
 
   src/rx-scala:
     dependencies:
+      '@bitwin-bb/scala':
+        specifier: workspace:*
+        version: link:../scala
       '@quenty/ducktype':
         specifier: workspace:*
         version: link:../ducktype
@@ -5177,9 +5180,6 @@ importers:
       '@quenty/rx':
         specifier: workspace:*
         version: link:../rx
-      '@quenty/scala':
-        specifier: workspace:*
-        version: link:../scala
       '@quenty/tuple':
         specifier: workspace:*
         version: link:../tuple

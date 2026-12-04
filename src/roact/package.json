@@ -1,5 +1,5 @@
 {
-  "name": "@quenty/roact",
+  "name": "@bitwin-bb/roact",
   "version": "1.0.0",
   "description": "Roact, Roblox's original declarative UI library, forked from Roblox's roact",
   "keywords": [
@@ -10,11 +10,11 @@
     "ui"
   ],
   "bugs": {
-    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
     "directory": "src/roact/"
   },
   "funding": {
@@ -34,6 +34,6 @@
     "@quentystudios/jest-lua": "3.10.0-quenty.3"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   }
 }

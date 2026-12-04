@@ -1,5 +1,5 @@
 {
-  "name": "@quenty/luau-polyfill",
+  "name": "@bitwin-bb/luau-polyfill",
   "version": "1.0.0",
   "description": "JavaScript standard library for Luau (Array, Object, Map, Set, Promise, Symbol, timers and more), forked from jsdotlua's luau-polyfill",
   "keywords": [
@@ -11,11 +11,11 @@
     "javascript"
   ],
   "bugs": {
-    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
     "directory": "src/luau-polyfill/"
   },
   "funding": {
@@ -38,6 +38,6 @@
     "@quentystudios/jest-lua": "3.10.0-quenty.3"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   }
 }

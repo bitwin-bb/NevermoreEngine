@@ -19,7 +19,7 @@ JavaScript standard library for Luau (Array, Object, Map, Set, Promise, Symbol, 
 ## Installation
 
 ```
-npm install @quenty/luau-polyfill --save
+npm install @bitwin-bb/luau-polyfill --save
 ```
 
 Forked from [luau-polyfill](https://github.com/jsdotlua/luau-polyfill) 1.2.7, [symbol-luau](https://github.com/Roblox/symbol-luau) 1.0.1 and [roblox-lua-promise](https://github.com/jsdotlua/roblox-lua-promise) 3.5.0. Its code is unchanged except for comments (a docs header, and upstream doc comments made plain so they stay off the Nevermore docs site) and how the modules find each other: they load through the Nevermore loader. Each library is a module of its own, named so that it does not collide with a Nevermore module:

@@ -1,5 +1,5 @@
 {
-  "name": "@quenty/react",
+  "name": "@bitwin-bb/react",
   "version": "1.0.0",
   "description": "React 17 for Roblox (React and ReactRoblox), forked from jsdotlua's react-lua",
   "keywords": [
@@ -11,11 +11,11 @@
     "ui"
   ],
   "bugs": {
-    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
     "directory": "src/react/"
   },
   "funding": {
@@ -32,12 +32,12 @@
     "jsdotlua"
   ],
   "dependencies": {
+    "@bitwin-bb/luau-polyfill": "workspace:*",
     "@quenty/loader": "workspace:*",
-    "@quenty/luau-polyfill": "workspace:*",
     "@quenty/nevermore-test-runner": "workspace:*",
     "@quentystudios/jest-lua": "3.10.0-quenty.3"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   }
 }

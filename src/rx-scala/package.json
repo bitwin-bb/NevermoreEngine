@@ -1,5 +1,5 @@
 {
-  "name": "@quenty/rx-scala",
+  "name": "@bitwin-bb/rx-scala",
   "version": "1.0.0",
   "description": "Bridges Scala types and collections with Rx observables",
   "keywords": [
@@ -9,11 +9,11 @@
     "rx-scala"
   ],
   "bugs": {
-    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
     "directory": "src/rx-scala/"
   },
   "funding": {
@@ -28,16 +28,16 @@
     "Quenty"
   ],
   "dependencies": {
+    "@bitwin-bb/scala": "workspace:*",
     "@quenty/ducktype": "workspace:*",
     "@quenty/loader": "workspace:*",
     "@quenty/maid": "workspace:*",
     "@quenty/nevermore-test-runner": "workspace:*",
     "@quenty/rx": "workspace:*",
-    "@quenty/scala": "workspace:*",
     "@quenty/tuple": "workspace:*",
     "@quentystudios/jest-lua": "3.10.0-quenty.3"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   }
 }

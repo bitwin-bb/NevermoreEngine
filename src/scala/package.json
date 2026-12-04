@@ -1,5 +1,5 @@
 {
-  "name": "@quenty/scala",
+  "name": "@bitwin-bb/scala",
   "version": "1.0.0",
   "description": "Scala 3 concepts for Roblox: Option, Either, Try, immutable collections, pattern matching, case classes, enums and for comprehensions",
   "keywords": [
@@ -9,11 +9,11 @@
     "scala"
   ],
   "bugs": {
-    "url": "https://github.com/Quenty/NevermoreEngine/issues"
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Quenty/NevermoreEngine.git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
     "directory": "src/scala/"
   },
   "funding": {
@@ -36,6 +36,6 @@
     "@quentystudios/jest-lua": "3.10.0-quenty.3"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   }
 }

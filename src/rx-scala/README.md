@@ -19,7 +19,7 @@ Bridges Scala types and collections with Rx observables
 ## Installation
 
 ```
-npm install @quenty/rx-scala --save
+npm install @bitwin-bb/rx-scala --save
 ```
 
 ## Usage

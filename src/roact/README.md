@@ -19,10 +19,10 @@ Roact, Roblox's original declarative UI library, forked from Roblox's roact
 ## Installation
 
 ```
-npm install @quenty/roact --save
+npm install @bitwin-bb/roact --save
 ```
 
-Forked from [Roact](https://github.com/Roblox/roact) 1.4.4. Its code is unchanged except for a docs header comment. Roblox no longer develops Roact; new code should use `@quenty/react`, whose API is close to Roact's. Roact's TestEZ specs are left out, since Nevermore runs its tests with Jest.
+Forked from [Roact](https://github.com/Roblox/roact) 1.4.4. Its code is unchanged except for a docs header comment. Roblox no longer develops Roact; new code should use `@bitwin-bb/react`, whose API is close to Roact's. Roact's TestEZ specs are left out, since Nevermore runs its tests with Jest.
 
 ## Usage
 
