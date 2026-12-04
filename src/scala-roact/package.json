@@ -1,0 +1,48 @@
+{
+  "name": "@bitwin-bb/scala-roact",
+  "version": "1.0.0",
+  "description": "Roact children from Scala collections, and Roact bindings fed by For comprehensions",
+  "keywords": [
+    "Roblox",
+    "Nevermore",
+    "Lua",
+    "scala-roact",
+    "scala",
+    "roact",
+    "ui"
+  ],
+  "bugs": {
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
+    "directory": "src/scala-roact/"
+  },
+  "funding": {
+    "type": "patreon",
+    "url": "https://www.patreon.com/quenty"
+  },
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm"
+  },
+  "contributors": [
+    "Quenty",
+    "bitwin-bb"
+  ],
+  "dependencies": {
+    "@bitwin-bb/roact": "workspace:*",
+    "@bitwin-bb/rx-roact": "workspace:*",
+    "@bitwin-bb/rx-scala": "workspace:*",
+    "@bitwin-bb/scala": "workspace:*",
+    "@quenty/loader": "workspace:*",
+    "@quenty/maid": "workspace:*",
+    "@quenty/nevermore-test-runner": "workspace:*",
+    "@quenty/rx": "workspace:*",
+    "@quentystudios/jest-lua": "3.10.0-quenty.3"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

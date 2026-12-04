@@ -1,0 +1,46 @@
+{
+  "name": "@bitwin-bb/rx-roact",
+  "version": "1.0.0",
+  "description": "Feeds Rx observables into Roact bindings and props, and mounts Roact trees as observables",
+  "keywords": [
+    "Roblox",
+    "Nevermore",
+    "Lua",
+    "rx-roact",
+    "rx",
+    "roact",
+    "ui"
+  ],
+  "bugs": {
+    "url": "https://github.com/bitwin-bb/NevermoreEngine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bitwin-bb/NevermoreEngine.git",
+    "directory": "src/rx-roact/"
+  },
+  "funding": {
+    "type": "patreon",
+    "url": "https://www.patreon.com/quenty"
+  },
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm"
+  },
+  "contributors": [
+    "Quenty",
+    "bitwin-bb"
+  ],
+  "dependencies": {
+    "@bitwin-bb/roact": "workspace:*",
+    "@quenty/loader": "workspace:*",
+    "@quenty/maid": "workspace:*",
+    "@quenty/nevermore-test-runner": "workspace:*",
+    "@quenty/rx": "workspace:*",
+    "@quenty/valueobject": "workspace:*",
+    "@quentystudios/jest-lua": "3.10.0-quenty.3"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

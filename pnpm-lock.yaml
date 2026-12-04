@@ -5160,6 +5160,48 @@ importers:
         specifier: 3.10.0-quenty.3
         version: 3.10.0-quenty.3
 
+  src/rx-react:
+    dependencies:
+      '@bitwin-bb/react':
+        specifier: workspace:*
+        version: link:../react
+      '@quenty/loader':
+        specifier: workspace:*
+        version: link:../loader
+      '@quenty/nevermore-test-runner':
+        specifier: workspace:*
+        version: link:../nevermore-test-runner
+      '@quenty/rx':
+        specifier: workspace:*
+        version: link:../rx
+      '@quentystudios/jest-lua':
+        specifier: 3.10.0-quenty.3
+        version: 3.10.0-quenty.3
+
+  src/rx-roact:
+    dependencies:
+      '@bitwin-bb/roact':
+        specifier: workspace:*
+        version: link:../roact
+      '@quenty/loader':
+        specifier: workspace:*
+        version: link:../loader
+      '@quenty/maid':
+        specifier: workspace:*
+        version: link:../maid
+      '@quenty/nevermore-test-runner':
+        specifier: workspace:*
+        version: link:../nevermore-test-runner
+      '@quenty/rx':
+        specifier: workspace:*
+        version: link:../rx
+      '@quenty/valueobject':
+        specifier: workspace:*
+        version: link:../valueobject
+      '@quentystudios/jest-lua':
+        specifier: 3.10.0-quenty.3
+        version: 3.10.0-quenty.3
+
   src/rx-scala:
     dependencies:
       '@bitwin-bb/scala':
@@ -5341,6 +5383,63 @@ importers:
       '@quenty/tuple':
         specifier: workspace:*
         version: link:../tuple
+      '@quentystudios/jest-lua':
+        specifier: 3.10.0-quenty.3
+        version: 3.10.0-quenty.3
+
+  src/scala-react:
+    dependencies:
+      '@bitwin-bb/react':
+        specifier: workspace:*
+        version: link:../react
+      '@bitwin-bb/rx-react':
+        specifier: workspace:*
+        version: link:../rx-react
+      '@bitwin-bb/rx-scala':
+        specifier: workspace:*
+        version: link:../rx-scala
+      '@bitwin-bb/scala':
+        specifier: workspace:*
+        version: link:../scala
+      '@quenty/loader':
+        specifier: workspace:*
+        version: link:../loader
+      '@quenty/nevermore-test-runner':
+        specifier: workspace:*
+        version: link:../nevermore-test-runner
+      '@quenty/rx':
+        specifier: workspace:*
+        version: link:../rx
+      '@quentystudios/jest-lua':
+        specifier: 3.10.0-quenty.3
+        version: 3.10.0-quenty.3
+
+  src/scala-roact:
+    dependencies:
+      '@bitwin-bb/roact':
+        specifier: workspace:*
+        version: link:../roact
+      '@bitwin-bb/rx-roact':
+        specifier: workspace:*
+        version: link:../rx-roact
+      '@bitwin-bb/rx-scala':
+        specifier: workspace:*
+        version: link:../rx-scala
+      '@bitwin-bb/scala':
+        specifier: workspace:*
+        version: link:../scala
+      '@quenty/loader':
+        specifier: workspace:*
+        version: link:../loader
+      '@quenty/maid':
+        specifier: workspace:*
+        version: link:../maid
+      '@quenty/nevermore-test-runner':
+        specifier: workspace:*
+        version: link:../nevermore-test-runner
+      '@quenty/rx':
+        specifier: workspace:*
+        version: link:../rx
       '@quentystudios/jest-lua':
         specifier: 3.10.0-quenty.3
         version: 3.10.0-quenty.3
